@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "OyOwnLSaGGk=",
+  "dgSpecHash": "G3A49gb/jsM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\enzol\\Desktop\\Carteleria\\Repositorio\\Repositorio.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/et12alumno/Escritorio/Carteleria/Repositorio/Repositorio.csproj",
+  "expectedPackageFiles": [
+    "/home/et12alumno/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.15/microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "/home/et12alumno/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.15/microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "/home/et12alumno/.nuget/packages/mysqlconnector/3.0.0/mysqlconnector.3.0.0.nupkg.sha512"
+  ],
   "logs": []
 }

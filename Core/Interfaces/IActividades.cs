@@ -1,12 +1,9 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using Core.Entidades;
+using Core.Dto;
 
-namespace Core.Interfaces
-{
-    public interface IActividades
+namespace Core.Interfaces;
+    public interface Iactividades
     {
-        
+        public IEnumerable<Actividades> GetActividades();
+        public DtoActividades DetalleActividad(int idActividad);
     }
-}

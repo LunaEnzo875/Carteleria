@@ -4,7 +4,9 @@ using System.Linq;
 using System.Threading.Tasks;
 
 namespace Core.Dto;
-    public class ActividadesDto
+
+    public class DtoActividades
     {
-        
+        public string Descripcion { get; set; }
+        public DateTime Fecha { get; set; }
     }

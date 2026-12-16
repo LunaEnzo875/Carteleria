@@ -1,10 +1,10 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using Core.Entidades;
 
-namespace Core.IRepositorios;
-    public interface IRepoActividades
-    {
-        
-    }
+namespace Core.IRepo;
+
+public interface IRepoActividades
+{
+    IEnumerable<Actividades> GetActividad();
+    Actividades DetalleActividad(int idActividad);
+    Actividades FechaActividad(DateTime fecha);
+}
