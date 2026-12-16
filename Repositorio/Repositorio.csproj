@@ -4,6 +4,8 @@
     <ProjectReference Include="..\Core\Entidades.csproj" />
     <ProjectReference Include="..\Data\Data.csproj" />
     <ProjectReference Include="..\Service\Service.csproj" />
+    <PackageReference Include="Dapper" Version="2.1.79" />
+    <PackageReference Include="MySql.Data" Version="26.7.0" />
     <PackageReference Include="MySqlConnector" Version="3.0.0" />
   </ItemGroup>
 
