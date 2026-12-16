@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Core\Entidades\Entidades.csproj" />
+    <ProjectReference Include="..\Core\Entidades.csproj" />
     <ProjectReference Include="..\Service\Service.csproj" />
   </ItemGroup>
 

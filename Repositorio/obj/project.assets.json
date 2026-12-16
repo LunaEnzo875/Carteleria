@@ -54,6 +54,19 @@
           }
         }
       },
+      "Data/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Entidades": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Data.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Data.dll": {}
+        }
+      },
       "Entidades/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -67,6 +80,10 @@
       "Service/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Data": "1.0.0",
+          "Entidades": "1.0.0"
+        },
         "compile": {
           "bin/placeholder/Service.dll": {}
         },
@@ -209,6 +226,11 @@
         "mysqlconnector.nuspec"
       ]
     },
+    "Data/1.0.0": {
+      "type": "project",
+      "path": "../Data/Data.csproj",
+      "msbuildProject": "../Data/Data.csproj"
+    },
     "Entidades/1.0.0": {
       "type": "project",
       "path": "../Core/Entidades.csproj",
@@ -222,6 +244,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Data >= 1.0.0",
       "Entidades >= 1.0.0",
       "MySqlConnector >= 3.0.0",
       "Service >= 1.0.0"
@@ -255,6 +278,9 @@
           "projectReferences": {
             "/home/et12alumno/Escritorio/Carteleria/Core/Entidades.csproj": {
               "projectPath": "/home/et12alumno/Escritorio/Carteleria/Core/Entidades.csproj"
+            },
+            "/home/et12alumno/Escritorio/Carteleria/Data/Data.csproj": {
+              "projectPath": "/home/et12alumno/Escritorio/Carteleria/Data/Data.csproj"
             },
             "/home/et12alumno/Escritorio/Carteleria/Service/Service.csproj": {
               "projectPath": "/home/et12alumno/Escritorio/Carteleria/Service/Service.csproj"

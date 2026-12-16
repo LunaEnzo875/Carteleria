@@ -2,7 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Data\Data.csproj" />
-    <ProjectReference Include="..\Core\Entidades\Entidades.csproj" />
+    <ProjectReference Include="..\Core\Entidades.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\Core\Entidades\Entidades.csproj" />
+    <ProjectReference Include="..\Core\Entidades.csproj" />
     <ProjectReference Include="..\Data\Data.csproj" />
     <ProjectReference Include="..\Service\Service.csproj" />
     <PackageReference Include="MySqlConnector" Version="3.0.0" />

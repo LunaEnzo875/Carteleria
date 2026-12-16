@@ -1,6 +1,10 @@
 <Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Entidades.csproj" />
+  </Folder>
   <Project Path="API/API.csproj" />
   <Project Path="Data/Data.csproj" />
-  <Project Path="Entidades/Entidades.csproj" />
+  <Project Path="MVC/MVC.csproj" />
+  <Project Path="Repositorio/Repositorio.csproj" />
   <Project Path="Service/Service.csproj" />
 </Solution>
