@@ -1,4 +1,4 @@
-using Core.interface;
+using System.Data;
 
 namespace Repositorio;
 public class Repo

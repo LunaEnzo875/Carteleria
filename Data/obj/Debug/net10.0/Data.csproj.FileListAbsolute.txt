@@ -1,0 +1,16 @@
+/home/et12alumno/Escritorio/Carteleria/Data/bin/Debug/net10.0/Data.deps.json
+/home/et12alumno/Escritorio/Carteleria/Data/bin/Debug/net10.0/Data.dll
+/home/et12alumno/Escritorio/Carteleria/Data/bin/Debug/net10.0/Data.pdb
+/home/et12alumno/Escritorio/Carteleria/Data/bin/Debug/net10.0/Entidades.dll
+/home/et12alumno/Escritorio/Carteleria/Data/bin/Debug/net10.0/Entidades.pdb
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.csproj.AssemblyReference.cache
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.GeneratedMSBuildEditorConfig.editorconfig
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.AssemblyInfoInputs.cache
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.AssemblyInfo.cs
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.csproj.CoreCompileInputs.cache
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.sourcelink.json
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.csproj.Up2Date
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.dll
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/refint/Data.dll
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/Data.pdb
+/home/et12alumno/Escritorio/Carteleria/Data/obj/Debug/net10.0/ref/Data.dll

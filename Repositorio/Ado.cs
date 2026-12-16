@@ -1,6 +1,7 @@
 ﻿using MySqlConnector;
 using System.Data;
-namespace Repo;
+
+namespace Repositorio;
 
 public class Ado : IAdo
 {
